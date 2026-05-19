@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-800;
+  }
+
+  body {
+    @apply bg-gray-950 text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .admin-card {
+    @apply bg-gray-800/50 border border-gray-700/50 rounded-xl;
+  }
+
+  .admin-input {
+    @apply w-full px-4 py-2.5 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-admin-500 focus:border-transparent;
+  }
+
+  .admin-btn {
+    @apply px-4 py-2 bg-admin-600 hover:bg-admin-700 text-white font-medium rounded-lg transition-colors duration-200;
+  }
+}
