@@ -6,6 +6,8 @@ import { AdminDashboardPage } from "../pages/dashboard/AdminDashboardPage"
 import { AdminProblemsPage } from "../pages/problems/AdminProblemsPage"
 import { AdminUsersPage } from "../pages/users/AdminUsersPage"
 import { AdminBattlesPage } from "../pages/battles/AdminBattlesPage"
+import DisputesListPage from "../pages/disputes/DisputesListPage"
+import DisputeDetailPage from "../pages/disputes/DisputeDetailPage"
 
 export const AdminRoutes = () => {
   return (
@@ -19,6 +21,8 @@ export const AdminRoutes = () => {
           <Route path="/problems" element={<AdminProblemsPage />} />
           <Route path="/users" element={<AdminUsersPage />} />
           <Route path="/battles" element={<AdminBattlesPage />} />
+          <Route path="/disputes" element={<DisputesListPage />} />
+          <Route path="/disputes/:id" element={<DisputeDetailPage />} />
         </Route>
       </Route>
 
